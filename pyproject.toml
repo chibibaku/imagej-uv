@@ -1,0 +1,10 @@
+[project]
+name = "imagej"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyimagej>=1.7.0",
+    "scyjava>=1.12.1",
+]
